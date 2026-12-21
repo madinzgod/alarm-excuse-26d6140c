@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """Funniest Excuse for Sleeping Through Your Alarm.
 
-Angle v2: stronger than dream-me because the mistake is concrete and
-domestic — a beeping box misidentified in the dark. He does not deny
-hearing it; he politely waits for food he never cooked, which makes
-the lie sound half-asleep and oddly courteous.
+Angle v3: an action beats a misidentification. He applauds the alarm
+like a theatre audience, then invents an etiquette rule — leaving
+before the encore is rude — to justify staying in bed. The manners
+are the joke, and they sound genuinely half-asleep.
 """
 
 import os
 from pathlib import Path
 
-# Revision: "waited politely" is the laugh — courtesy toward an
-# appliance — so it gets the final slot, nothing after it.
+# Revision: open on the applause itself, no throat-clearing, and end
+# on "rude" so the invented etiquette is the last word.
 LINE = (
-    "I heard it. I just thought it was the microwave finishing "
-    "something I never put in, so I waited politely."
+    "I applauded. Half asleep, I thought the alarm was the end of a "
+    "show, and leaving before the encore felt rude."
 )
 
 
