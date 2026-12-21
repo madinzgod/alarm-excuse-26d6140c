@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """Funniest Excuse for Sleeping Through Your Alarm.
 
-Angle: the excuse is blurted half asleep, so it needs a believable
-little scene first and a lazy twist second. Dream-me does the whole
-morning routine; real-me claims a supervisory role from bed. No dead
-phone, no broken alarm, no plain snooze gag.
+Angle v2: stronger than dream-me because the mistake is concrete and
+domestic — a beeping box misidentified in the dark. He does not deny
+hearing it; he politely waits for food he never cooked, which makes
+the lie sound half-asleep and oddly courteous.
 """
 
 import os
 from pathlib import Path
 
-# Revision: cut "commuted" — showered already sells the routine, and
-# the shorter setup lands the supervise-from-bed payoff faster.
+# Revision: "waited politely" is the laugh — courtesy toward an
+# appliance — so it gets the final slot, nothing after it.
 LINE = (
-    "In my dream I got up and showered. Dream-me handled the morning, "
-    "so real-me stayed in bed to supervise."
+    "I heard it. I just thought it was the microwave finishing "
+    "something I never put in, so I waited politely."
 )
 
 
