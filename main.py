@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """Funniest Excuse for Sleeping Through Your Alarm.
 
-Angle v4: a bodily detail everyone recognises — one eye open, one
-still dark — reframed as a software bug. Waiting for the update in
-bed turns doing nothing into a support ticket he has already filed,
-which is fresher than theatre manners and very mutterable.
+Angle v5: he actually obeys the alarm — sits up like a responsible
+adult — and that tiny victory is what defeats him. Pride, then a
+celebration lie-down, then sleep. Self-sabotage in three beats, no
+gadget, no stock gag, and the most human of the set.
 """
 
 import os
 from pathlib import Path
 
-# Revision: "filed it" does the bureaucratic work in two words, so
-# the line can end on the bed — where he stayed the whole time.
+# Revision: end on "won" — the celebration quietly becomes a contest
+# against the alarm, and he is proud of the wrong result.
 LINE = (
-    "One eye opened, the other stayed dark, so I filed it as a "
-    "software bug and waited for the update in bed."
+    "I sat up like a responsible adult, felt so proud of myself, "
+    "I lay back down to celebrate — and won."
 )
 
 
