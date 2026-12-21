@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-excuse-for-sleeping-26d6140c/madinzgod/alarm-excuse-26d6140c/rank.svg)
 ![reward](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-excuse-for-sleeping-26d6140c/madinzgod/alarm-excuse-26d6140c/reward.svg)
 
-Entry for the make.fun bounty: https://make.fun/c/u-quiet-lynx-90-1758-funniest-excuse-for-sleeping-26d6140c
+Entry for the make.fun bounty: https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-excuse-for-sleeping-26d6140c
 
 One half-asleep line: a believable little scene first, then the lazy
 twist. Dream-me does the morning routine while real-me supervises
