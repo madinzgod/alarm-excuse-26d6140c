@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """Funniest Excuse for Sleeping Through Your Alarm.
 
-Angle v3: an action beats a misidentification. He applauds the alarm
-like a theatre audience, then invents an etiquette rule — leaving
-before the encore is rude — to justify staying in bed. The manners
-are the joke, and they sound genuinely half-asleep.
+Angle v4: a bodily detail everyone recognises — one eye open, one
+still dark — reframed as a software bug. Waiting for the update in
+bed turns doing nothing into a support ticket he has already filed,
+which is fresher than theatre manners and very mutterable.
 """
 
 import os
 from pathlib import Path
 
-# Revision: open on the applause itself, no throat-clearing, and end
-# on "rude" so the invented etiquette is the last word.
+# Revision: "filed it" does the bureaucratic work in two words, so
+# the line can end on the bed — where he stayed the whole time.
 LINE = (
-    "I applauded. Half asleep, I thought the alarm was the end of a "
-    "show, and leaving before the encore felt rude."
+    "One eye opened, the other stayed dark, so I filed it as a "
+    "software bug and waited for the update in bed."
 )
 
 
