@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """Funniest Excuse for Sleeping Through Your Alarm.
 
-Angle v6: blame the wall. He hears the alarm clearly and assigns it
-to the neighbour, then spends the morning in bed judging them for
-not getting up — smugness as the excuse, and the judgement is what
-keeps him horizontal long past his own alarm.
+Angle v7: he did not ignore it, he processed it. Turning the alarm
+off was meant to buy thinking time, but the half-asleep brain
+treated the decision like a browser tab: closed it, wiped the
+history so there was no evidence, and went back to sleep.
 """
 
 import os
 from pathlib import Path
 
-# Revision: "through the wall" sells the misassignment in four words;
-# end on the judging, the smug half-asleep activity itself.
+# Revision: three beats, each more final — closed the tab is the
+# decision, deleted the history is the cover-up, sleep is the crime.
 LINE = (
-    "I thought it was my neighbour's alarm through the wall, so I "
-    "lay there judging them for not getting up."
+    "I turned it off to think, and my brain closed the tab, "
+    "deleted the history, and went back to sleep."
 )
 
 
