@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """Funniest Excuse for Sleeping Through Your Alarm.
 
-Angle v7: he did not ignore it, he processed it. Turning the alarm
-off was meant to buy thinking time, but the half-asleep brain
-treated the decision like a browser tab: closed it, wiped the
-history so there was no evidence, and went back to sleep.
+Angle v8: he actually obeyed the alarm and got up. The failure
+is pure misplaced kindness — the still-warm bed looks abandoned,
+so half-asleep logic turns going back into loyalty: nobody
+should have to wake up alone, not even the bed.
 """
 
 import os
 from pathlib import Path
 
-# Revision: three beats, each more final — closed the tab is the
-# decision, deleted the history is the cover-up, sleep is the crime.
+# Revision: "still warm" makes the bed a character, "sorry for
+# itself" gives it feelings, "wake alone" flips who needs waking.
 LINE = (
-    "I turned it off to think, and my brain closed the tab, "
-    "deleted the history, and went back to sleep."
+    "I got up, but the bed was still warm and looked sorry "
+    "for itself, so I went back so it wouldn't wake alone."
 )
 
 
